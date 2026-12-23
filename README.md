@@ -11,7 +11,7 @@
 
 ## 👨‍💻 About Me
 
-🎓 I'm a passionate **Fullstack Developer** based in **Europe**, currently pursuing a degree in **Computer Science**.
+🎓 I'm a passionate **Fullstack Developer** based in **Europe**, currently working on my project **TheHiveHub**.
 
 💡 I'm deeply interested in **Reverse Engineering**, **Cybersecurity**, and low-level **Networking** systems.
 
